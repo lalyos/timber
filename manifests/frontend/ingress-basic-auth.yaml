@@ -6,19 +6,19 @@ metadata:
     # k htpasswd create basic-auth admin=secret
     nginx.ingress.kubernetes.io/auth-type: basic
     nginx.ingress.kubernetes.io/auth-secret: basic-auth
-    nginx.ingress.kubernetes.io/auth-realm: 'Authentication Required - foo'
+    nginx.ingress.kubernetes.io/auth-realm: "Authentication Required - foo"
 spec:
   rules:
-  -   host: timber.${NS}.k8z.eu
-      http:
-        paths:
-          - path: /
-            pathType: ImplementationSpecific
-            backend:
-              service:
-                name: timber-frontend
-                port:
-                  number: 8080
+  - host: timber.${NS}.k3z.eu
+    http:
+      paths:
+        - path: /
+          pathType: ImplementationSpecific
+          backend:
+            service:
+              name: timber-frontend
+              port:
+                number: 8080
 ---
 apiVersion: v1
 kind: Secret
