@@ -29,7 +29,7 @@ metadata:
   name: timber-backend
 spec:
   ports:
-  - port: 8080
+  - port: 80
     protocol: TCP
     targetPort: 8080
   selector:
@@ -57,7 +57,7 @@ spec:
         ports:
         - containerPort: 8080
         env:
-        - {name: TIMBER_BACKEND_API_URL, value: "http://timber-backend:8080"}
+        - {name: TIMBER_BACKEND_API_URL, value: "http://timber-backend"}
         readinessProbe:
           httpGet:
             path: /
