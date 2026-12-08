@@ -9,7 +9,7 @@ metadata:
     nginx.ingress.kubernetes.io/auth-realm: "Authentication Required - foo"
 spec:
   rules:
-  - host: timber.${NS}.k3z.eu
+  - host: timber-${NS}.k8z.eu
     http:
       paths:
         - path: /
